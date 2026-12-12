@@ -2,7 +2,11 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
     "ask": [
-      "Edit(**/EXEMPLO.MD)"
+      "Edit(**/EXEMPLO.MD)",
+      "Edit(**/AULA.MD)"
+    ],
+    "deny": [
+      "Skill(anthropic-skills:docx)"
     ]
   },
   "hooks": {
